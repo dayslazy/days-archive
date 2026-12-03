@@ -59,7 +59,7 @@ window.SITE = {
   //   dev   → true shows an "in development" tag
   work: [
     { name: "ROPREPS CFB", kind: "roblox college football league", year: "12/2/26", url: "https://roprepscfb.github.io/", image: "assets/work/ropreps.jpg", dev: true },
-    { name: "UFF LEAGUE WEB", kind: "flag football league", year: "10/17/26", url: "https://uffleague.github.io/#/", image: "assets/work/uff.jpg" },
+    { name: "UFF LEAGUE WEB", kind: "flag football league", year: "10/17/26", url: "https://uffleague.github.io/uffleague/#/", image: "assets/work/uff.jpg?v=2" },
     { name: "Old Archive page", kind: "", year: "8/16/26", url: "https://dayslazy.github.io/days-archive/my%20website/", image: "assets/work/old-site.jpg?v=2" },
     { name: "Archived #4", kind: "", year: "", url: "", image: "" },
   ],
