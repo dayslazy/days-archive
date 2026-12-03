@@ -372,6 +372,10 @@
     cell("w-go", p.url ? "visit ↗" : "soon");
 
     typer(name, a);
+    if (p.dev) {
+      const tag = Object.assign(document.createElement("span"), { className: "w-dev", textContent: "in development" });
+      name.append(tag);
+    }
     a.addEventListener("mouseenter", () => showPeek(p, i));
     a.addEventListener("mouseleave", () => peek.classList.remove("is-on"));
 

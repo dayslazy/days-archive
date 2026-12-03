@@ -272,6 +272,11 @@ body.has-bg .lamps, body.has-bg .ground { display: none; }
 .connect-row .w-kind { text-align: right; }
 .w-name { font-weight: 600; font-size: 0.95rem; }
 .w-name.type { display: inline-grid; }
+.w-dev {
+  grid-area: 1 / 2; align-self: center; margin-left: 0.7rem;
+  padding: 0.1rem 0.45rem; border: 1px solid rgba(var(--accent-rgb), 0.5); border-radius: 3px;
+  color: var(--accent); font-size: 0.6rem; font-weight: 400; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap;
+}
 .w-kind, .w-year { color: var(--dim); font-size: 0.75rem; }
 .w-year { text-align: right; white-space: nowrap; }
 .w-go { text-align: right; white-space: nowrap; color: var(--dim); font-size: 0.75rem; transition: color 0.3s, transform 0.3s; }
