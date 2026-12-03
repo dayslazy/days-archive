@@ -50,7 +50,7 @@ window.SITE = {
   //   project → which site it was for (optional)
   //   stars   → 1–5 (optional, leave out to hide)
   reviews: [
-    { text: "placeholder — replace this with a real review.", name: "name", project: "UFF LEAGUE WEB", stars: 5 },
+    { text: "placeholder — replace this with a real review.", name: "name", project: "United Flag Football", stars: 5 },
   ],
 
   // past website designs. newest first.
@@ -58,8 +58,8 @@ window.SITE = {
   //   image → a screenshot, e.g. "assets/work/nycc.jpg" (leave "" for a placeholder)
   //   dev   → true shows an "in development" tag
   work: [
-    { name: "ROPREPS CFB", kind: "roblox college football league", year: "12/2/26", url: "https://roprepscfb.github.io/", image: "assets/work/ropreps.jpg", dev: true },
-    { name: "UFF LEAGUE WEB", kind: "flag football league", year: "10/17/26", url: "https://uffleague.github.io/uffleague/#/", image: "assets/work/uff.jpg?v=2" },
+    { name: "Ropreps", kind: "roblox college football league", year: "12/2/26", url: "https://roprepscfb.github.io/", image: "assets/work/ropreps.jpg", dev: true },
+    { name: "United Flag Football", kind: "flag football league", year: "10/17/26", url: "https://uffleague.github.io/uffleague/#/", image: "assets/work/uff.jpg?v=2" },
     { name: "Old Archive page", kind: "", year: "8/16/26", url: "https://dayslazy.github.io/days-archive/my%20website/", image: "assets/work/old-site.jpg?v=2" },
     { name: "Archived #4", kind: "", year: "", url: "", image: "" },
   ],
